@@ -1,0 +1,35 @@
+# -----------------------------
+# Python
+# -----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+backend_env/*
+
+# -----------------------------
+# Environment Variables
+# -----------------------------
+.env
+.env.*
+
+
+# -----------------------------
+# Migrations (optional rule)
+# -----------------------------
+# Uncomment ONLY if you know what you're doing
+# */migrations/*
+# !*/migrations/__init__.py
+
+# -----------------------------
+# IDE
+# -----------------------------
+.vscode/
+.idea/
+
+# -----------------------------
+# Coverage / Testing
+# -----------------------------
+htmlcov/
+.coverage
+.pytest_cache/
